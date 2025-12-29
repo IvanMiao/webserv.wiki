@@ -48,7 +48,8 @@ graph TD
         F -->|Static| G[File Handler]
         F -->|Dynamic| H[CGI Handler]
         F -->|Upload| I[Upload Handler]
-        G & H & I --> E
+        F -->|Error| J[Error Handler]
+        G & H & I & J--> E
     end
 ```
 
